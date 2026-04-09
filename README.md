@@ -205,7 +205,7 @@ public function notification(){
 
 | Version | Status     | Packagist           | Namespace    | Repo                                                                                  |
 |---------|------------|---------------------|--------------|---------------------------------------------------------------------------------------|
-| 1.x     | Latest     | `shiftechafrica/laravel-notification` | `Note/NoteServiceProvider` | [v1.0.6](https://github.com/SHIFTECH-AFRICA/laravel-notification/releases/tag/v1.0.6) |
+| 1.x     | Latest     | `shiftechafrica/laravel-notification` | `Note/NoteServiceProvider` | [v1.0.8](https://github.com/SHIFTECH-AFRICA/laravel-notification/releases/tag/v1.0.8) |
 
 [shiftechafrica/laravel-notification-1-repo]: https://github.com/SHIFTECH-AFRICA/laravel-notification
 
